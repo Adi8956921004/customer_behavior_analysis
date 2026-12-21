@@ -302,3 +302,4 @@ Computer Engineering Student | Aspiring Data Analyst
 If you find this project useful, feel free to explore the repository and share your feedback.
 
 **Tools:** Python | Pandas | PostgreSQL | SQL | Power BI
+<img width="464" height="249" alt="Dashboard" src="https://github.com/user-attachments/assets/ec65ce2f-f01d-4654-8316-a983deca87a4" />
